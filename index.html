@@ -782,7 +782,7 @@ input.money:focus{ border-color:rgba(254,108,38,.6); box-shadow:0 0 0 4px var(--
       <article class="pcard rec rv d2">
         <span class="glow" aria-hidden="true"></span>
         <span class="tagline">Booked Trades retainer</span>
-        <div class="amt"><span class="accent">$3,500</span> <small>/ month</small></div>
+        <div class="amt"><span class="accent">$3,000</span> <small>/ month</small></div>
         <p>Everything is included. No paid add-ons.</p>
         <ul>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Ads, lead follow-up and booking</li>
@@ -816,8 +816,8 @@ input.money:focus{ border-color:rgba(254,108,38,.6); box-shadow:0 0 0 4px var(--
 
         <div class="onejob rv d2">
           <span class="kicker">One job vs the retainer</span>
-          <div class="big">One average job covers about <b id="bt-months">2.1 months</b> of the retainer</div>
-          <div class="basis">Job value &times; 50% margin &divide; $3,500 retainer. Ad spend not included.</div>
+          <div class="big">One average job covers about <b id="bt-months">2.5 months</b> of the retainer</div>
+          <div class="basis">Job value &times; 50% margin &divide; $3,000 retainer. Ad spend not included.</div>
         </div>
 
         <div class="pie-wrap rv d2">
@@ -825,12 +825,12 @@ input.money:focus{ border-color:rgba(254,108,38,.6); box-shadow:0 0 0 4px var(--
             <circle cx="120" cy="120" r="80" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="28"/>
             <g transform="rotate(-90 120 120)">
               <circle id="segCost" class="seg seg-1" cx="120" cy="120" r="80" stroke="var(--cost)" stroke-dasharray="251.33 502.65" stroke-dashoffset="0"/>
-              <circle id="segProfit" class="seg seg-2" cx="120" cy="120" r="80" stroke="var(--green)" stroke-dasharray="219.49 502.65" stroke-dashoffset="-251.33"/>
-              <circle id="segInv" class="seg seg-3" cx="120" cy="120" r="80" stroke="var(--accent)" stroke-dasharray="31.83 502.65" stroke-dashoffset="-470.82"/>
+              <circle id="segProfit" class="seg seg-2" cx="120" cy="120" r="80" stroke="var(--green)" stroke-dasharray="222.84 502.65" stroke-dashoffset="-251.33"/>
+              <circle id="segInv" class="seg seg-3" cx="120" cy="120" r="80" stroke="var(--accent)" stroke-dasharray="28.48 502.65" stroke-dashoffset="-474.17"/>
             </g>
             <g class="ctr">
               <text x="120" y="102" text-anchor="middle" fill="var(--accent)" style="font-family:'Inter',sans-serif;font-weight:600;font-size:10px;letter-spacing:.12em;">YOUR RETURN</text>
-              <text id="bt-roi" x="120" y="138" text-anchor="middle" fill="var(--text)" style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:40px;letter-spacing:-1.5px;">6.9&#215;</text>
+              <text id="bt-roi" x="120" y="138" text-anchor="middle" fill="var(--text)" style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:40px;letter-spacing:-1.5px;">7.8&#215;</text>
               <text x="120" y="158" text-anchor="middle" fill="var(--mut)" style="font-family:'Inter',sans-serif;font-weight:500;font-size:10.5px;">profit per $1 invested</text>
             </g>
           </svg>
@@ -840,8 +840,8 @@ input.money:focus{ border-color:rgba(254,108,38,.6); box-shadow:0 0 0 4px var(--
             <div id="bt-sub">5 jobs &times; $15,000 each</div>
             <ul class="legend">
               <li><span class="sw" style="background:var(--cost)"></span><span class="lbl">Cost of doing the jobs</span><span class="amt"><span id="bt-cogs-amt">$37,500</span><span class="pct" id="bt-cogs-pct">50%</span></span></li>
-              <li><span class="sw" style="background:var(--green)"></span><span class="lbl">Your profit</span><span class="amt"><span id="bt-prof-amt">$32,750</span><span class="pct" id="bt-prof-pct">44%</span></span></li>
-              <li><span class="sw" style="background:var(--accent)"></span><span class="lbl">Booked Trades (ads + retainer)</span><span class="amt"><span id="bt-inv-amt">$4,750</span><span class="pct" id="bt-inv-pct">6%</span></span></li>
+              <li><span class="sw" style="background:var(--green)"></span><span class="lbl">Your profit</span><span class="amt"><span id="bt-prof-amt">$33,250</span><span class="pct" id="bt-prof-pct">44%</span></span></li>
+              <li><span class="sw" style="background:var(--accent)"></span><span class="lbl">Booked Trades (ads + retainer)</span><span class="amt"><span id="bt-inv-amt">$4,250</span><span class="pct" id="bt-inv-pct">6%</span></span></li>
             </ul>
             <p class="tool-note">Illustrative only. Assumes a 50% margin and ad spend at the $1,250 midpoint. Our slice stays fixed, so the bigger your month, the smaller our piece.</p>
           </div>
@@ -988,11 +988,11 @@ input.money:focus{ border-color:rgba(254,108,38,.6); box-shadow:0 0 0 4px var(--
 })();
 
 /* Calculator.
-   Slice = $3,500 retainer + $1,250 ad spend midpoint = $4,750 a month. Cost of the jobs = 50%.
+   Slice = $3,000 retainer + $1,250 ad spend midpoint = $4,250 a month. Cost of the jobs = 50%.
    Job value: typed by the visitor. Empty = $15,000. Minimum $8,000 (clamped, with a gentle hint).
-   One job covers (job value x 50% margin / $3,500 retainer) months of the retainer. */
+   One job covers (job value x 50% margin / $3,000 retainer) months of the retainer. */
 (function(){
-  var RETAINER=3500, AD_SPEND=1250, INV=RETAINER+AD_SPEND, M=0.5, C=2*Math.PI*80;
+  var RETAINER=3000, AD_SPEND=1250, INV=RETAINER+AD_SPEND, M=0.5, C=2*Math.PI*80;
   var DEFAULT_VALUE=15000, MIN_VALUE=8000, MAX_DIGITS=7;
   var $=function(id){ return document.getElementById(id); };
   var segCost=$('segCost'), segProfit=$('segProfit'), segInv=$('segInv');
